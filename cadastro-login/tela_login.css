@@ -1,0 +1,253 @@
+*{
+    margin: 0;
+
+}
+
+body{
+    text-align: center;
+    align-items: center;
+    background-color: #9393DA;
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    background-image: url('/imgs/site-logo.png');
+    background-size:contain;
+    background-position: right 50px; 
+    background-repeat: no-repeat; 
+    background-attachment:scroll; 
+    height: 100vh;
+    color: #333;
+   
+
+}
+
+header{
+    height: 70px;
+    background-color:  #9393DA;
+    padding: 13px;
+    margin:auto;
+
+}
+
+.flex{
+    border: solid red;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 1%;
+    margin-top: 1%;
+
+}
+
+.box{
+    border-radius: 20px;
+    background-color: #8d95a693;
+    align-content: center;
+    align-items: center;
+    margin: auto;
+    width: 550px;
+    padding: 20px;
+
+}
+
+head{
+    align-content: center;
+    text-align: center;
+
+}
+
+a{
+    color: #002EFF; 
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    margin-bottom:20px;
+}
+
+.dados{
+    padding: 30px;
+}
+
+.dados input{
+        background-color: transparent;
+        border: none;
+        border-bottom: 2px solid #ffffff;
+        margin: auto;
+        margin-bottom: 20px;
+        font-family: "Open Sans", sans-serif;
+        height: 40px;
+        width: 100%;   
+        font-size: 20px;    
+        color:#ffffff;
+
+}
+
+.dados input::placeholder{
+    color: #ffffff;
+
+}
+
+textarea:focus, input:focus {
+    box-shadow: 0 0 0 0;
+    outline: 0;
+    /* faz que quando, o input de entrada for clicado,
+     continue sem nenhuma borda de seleção */
+
+}
+
+.button{
+    width: 250px;
+    height: 45px;
+    font-size: 20px; 
+    padding: 10px; 
+    background-color: #FEE1DE;
+    color: #000000; 
+    border: none;
+    border-radius: 20px;
+    font-family: "Open Sans", sans-serif;
+
+}
+
+h1{
+    color: hsl(0, 0%, 100%);
+    font-size: 45px;
+    font-family: "/fontes/Libre Baskerville", serif;
+    font-weight: 400;
+
+}
+
+
+.termos_priv{
+    margin-bottom: 1px;
+    margin-top: 15px;
+    text-align: left;
+    color: #ffffff;
+
+}
+
+.input-left{
+    margin-left: 17%;
+
+}
+
+.search-container button:hover {
+    background: #ccc;
+
+}
+
+.search-container button {
+    padding: 10px 15px;
+    margin-top: 8px;
+    margin-right: 16px;
+    background: #ddd;
+    font-size: 17px;
+    border: none;
+    cursor: pointer; 
+
+}
+
+.search-container {
+    height: 5%;
+    border: solid red;
+
+}
+
+ul li{
+    display: inline-block;
+    margin-top: 15px;
+
+}
+    
+.header_link {
+    text-decoration: none;
+    padding: 8px;
+    color: #9393DA;
+    font-size:27px;
+    margin-top: 15px;
+    font-family: "Libre Baskerville", serif;
+
+}
+    
+nav{
+    background-color: #ffffff;
+    height:auto;
+    display:flex;
+   
+}
+     
+.search-container{
+    height: 30px;
+    width: 250px;
+    font-size: 15px;
+
+}
+
+.rcp_senha{
+    color: hsl(0, 0%, 100%);
+    font-size:xx-large;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;}
+
+p{
+    color: #ffffff;
+}
+
+.msg_rcpSenha{
+    color: #bfbdbcb6;
+    margin-left: 20px ; 
+    margin-right: 20px ;
+    
+}
+
+
+.centralizar{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+#fade1{
+    display: none; 
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: 11; 
+    background-color:rgba(0,0,0,0.4);
+    overflow: auto; 
+    padding-top: 100px; 
+    left: 0;
+    top: 0;
+
+}
+
+#termos-modal{
+    background-color: #ffffff;
+    width: 800px;
+    padding: 20px;
+    z-index: 12; /* coloca esse contâiner sobreposto ao fundo */
+    margin: auto;
+    border-radius: 20px;
+    color: #555555;
+}
+
+.header-termos{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #888;
+    margin-bottom:10px ;
+
+}
+
+#termos-titulo{
+    color: #1f2326;;
+    font-size: x-large;
+}
+#fechar-termos{
+    height: 40px;
+    width: 60px;
+    border: 1px red; 
+    border-radius: 20px;
+   background-color: #00000000;
+    color: black;
+    font-size: x-large;
+}

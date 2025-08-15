@@ -1,0 +1,193 @@
+*{
+    margin: 0;
+}
+
+body{
+    text-align: center;
+    align-items: center;
+    background-color: #1f2326;
+    margin: 0;
+    overflow-x: hidden;
+   overflow-y: hidden;
+    height: 100vh;
+    color: #333; 
+}
+
+header{
+    background-color:  hsl(0, 61%, 25%);
+    padding: 13px;
+    margin:auto;
+}
+
+.flex{
+    border: solid red;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+
+.box{
+    border-radius: 5%;
+    background-color: #8d95a693;
+    align-content: center;
+    align-items: center;
+    margin: auto;
+    width: 650px;
+    height: 350px;
+    padding: 20px;
+
+    
+}
+
+head{
+    align-content: center;
+    text-align: center;
+}
+
+a{
+    color: #002EFF; 
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    margin-bottom:20px;
+}
+
+.dados{
+    padding: 30px;
+}
+
+.dados input{
+        background-color: transparent;
+        border: none;
+        border-bottom: 2px solid rgb(191, 189, 188);
+        margin: auto;
+        margin-bottom: 20px;
+        font-family: "Open Sans", sans-serif;
+        height: 40px;
+        width: 100%;   
+        font-size: 20px;    
+        color:rgb(51, 51, 51)
+}
+
+.dados input::placeholder{
+color: rgb(191, 189, 188);
+}
+textarea:focus, input:focus {
+    box-shadow: 0 0 0 0;
+    outline: 0;
+    /* faz que quando, o input de entrada for clicado,
+     continue sem nenhuma borda de seleção */
+}
+
+.button{
+    width: 250px;
+    height: 45px;
+    font-size: 20px; 
+    padding: 10px; 
+    background-color: #D9D9D9;
+    color: #000000; 
+    border: none;
+    border-radius: 20px;
+    font-family: "Open Sans", sans-serif;
+}
+
+h1{
+    color: hsl(0, 0%, 100%);
+    font-size: 45px;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;
+}
+
+.logo_fundo{
+    z-index: -2;
+    position: absolute;
+    top: 180px;
+    left: 1300px;
+    height: 200vh;
+    width: 650px;
+    
+}
+
+
+.termos_priv{
+    margin-bottom: 1px;
+    margin-top: 15px;
+    text-align: left;
+    color: #BFBDBC;
+}
+
+.input-left{
+    margin-left: 17%;
+}
+
+.search-container button:hover {
+    background: #ccc;
+}
+.search-container button {
+    padding: 10px 15px;
+    margin-top: 8px;
+    margin-right: 16px;
+    background: #ddd;
+    font-size: 17px;
+    border: none;
+    cursor: pointer; 
+}
+
+.search-container {
+    height: 5%;
+    border: solid red;
+}
+
+ul li{
+    display: inline-block;
+    margin-top: 15px
+}
+    
+.header_link {
+    text-decoration: none;
+    padding: 8px;
+    color: #FFEFD2;
+    font-size:27px;
+    margin-top: 15px;
+    font-family: "Libre Baskerville", serif;
+
+}
+    
+nav{
+    background-color: #681919;
+    height:auto;
+    display:flex;
+   
+    
+}
+     
+.search-container{
+    height: 30px;
+    width: 250px;
+    font-size: 15px;
+}
+
+.adm-login{
+    color: #E6C17D;
+    font-size:300%;
+    font-family: "Libre Baskerville", serif;
+    font-weight: 400;}
+
+        p{
+            color: #BFBDBC;
+            margin-top: 10px;
+        }i
+
+    .msg_admLogin{
+        color: #bfbdbcb6;
+        margin-left: 20px ; 
+        margin-right: 20px ;
+    
+    }
+    
+.centralizar{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+}
